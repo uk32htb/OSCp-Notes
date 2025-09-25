@@ -1,0 +1,9 @@
+File share 
+
+auxiliary/scanner/smb/smb_enumusers :- to enumearte the usernames 
+To get the shares 
+auxiliary/scanner/smb/smb_enumshares 
+smbclient -L \\\\<IP address>\\
+smbmap -H <IP address> 
+
+auxiliary/scanner/smb/smb_login :- To bruteforce specific user 

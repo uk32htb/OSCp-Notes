@@ -1,0 +1,11 @@
+Hijacking access token of admin kind of user. This is created and managed by "Local Security sauthority Subsystem Service (LSASS)"
+
+Privileges required for TOEKN IMPERSONATION 
+  1) SeAsignPrimaryToken :- Allows a user to impersonate tokens. 
+  2) SeCreateToken :- Allows a user to create an arbitary token with administrative privileges. 
+  3) SeImpersonatePrivilege :- Allows a user to create process under the security context of another user (mainly user with administrative privileges) 
+
+
+Application called "Incognito Module in MSFconsole" 
+
+meterpreter > list_tokens -u :- Will share the list of tokens 

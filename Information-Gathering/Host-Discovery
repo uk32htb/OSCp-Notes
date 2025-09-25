@@ -1,0 +1,2 @@
+1) nmap -sn <IP address>
+2) nmap -Pn -sS -v -p- <address>

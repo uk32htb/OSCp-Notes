@@ -1,0 +1,41 @@
+1) DNS lookup 
+  a) nslookup <domain> :- For Windows 
+  b) host <domain> :- For linux 
+
+2) robots.txt :- Hidden directories 
+
+3) sitemap.xml or sitemaps.xml :- To check what pages are available
+  domsin.sitemap.xml or domain.sitemaps.xml 
+
+4) builtwith or wappalyzer :- Details of the website technologies (GUI based) 
+   whatweb :- this is CLI based
+
+5) HTTrack :- This will download the site to local 
+  sudo apt-get install webhttrack 
+  open httrack and download the site 
+
+6) whois :- This will share details of website owner, CLI command is "whois <domain>" or we can use GUI by access the website. 
+
+7) Netcraft :- We can use to gather all the above fron "Netcraft" website
+  Note :- This will give the details is any SSL vulnerabilities. 
+
+8) DNS recon :- We can use to get the DNS details "dnsrecon -d domain" 
+
+9) DNS Dumster:-  Website which can be used to gather details "https://dnsdumpster.com/"
+
+10) wafw00f :- Tool to identify if we have any Web application firewall in between. 
+    "wafw00f <website>
+
+11) Sublist3r :- Subdomain discovery by searching search engine. Not like ffuf or gobuster
+    sublist3r -d <domain> {will search all the search engine}
+
+12) GOOGLE DORKS!!! :- Exploit-db has list for Google dorks "https://www.exploit-db.com/google-hacking-database"
+
+13) Harvester :- Tool to extract emails from online or leaked database. 
+    theharvester -d <domain/company> -b google,yahoo,linkedin,gogduck,dnssumpster,crtsh
+
+14) We can use "haveibeenpwned" website to check for any password leaks
+
+
+
+

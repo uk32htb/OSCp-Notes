@@ -1,0 +1,144 @@
+nmap -sS 10.129.192.43 -p- 
+Starting Nmap 7.94SVN ( https://nmap.org ) at 2025-05-28 01:49 CDT
+Stats: 0:00:45 elapsed; 0 hosts completed (1 up), 1 undergoing SYN Stealth Scan
+SYN Stealth Scan Timing: About 47.67% done; ETC: 01:51 (0:00:49 remaining)
+Nmap scan report for 10.129.192.43
+Host is up (0.040s latency).
+Not shown: 65526 closed tcp ports (reset)
+PORT      STATE SERVICE
+135/tcp   open  msrpc
+139/tcp   open  netbios-ssn
+445/tcp   open  microsoft-ds
+49152/tcp open  unknown
+49153/tcp open  unknown
+49154/tcp open  unknown
+49155/tcp open  unknown
+49156/tcp open  unknown
+49157/tcp open  unknown
+
+
+
+nmap -sS 10.129.192.43 -p 139,445,445 --script=smb* -v
+
+PORT    STATE SERVICE
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+
+Host script results:
+| smb-mbenum: 
+|   Master Browser
+|     HARIS-PC  6.1  
+|   Potential Browser
+|     HARIS-PC  6.1  
+|   Server service
+|     HARIS-PC  6.1  
+|   Windows NT/2000/XP/2003 server
+|     HARIS-PC  6.1  
+|   Workstation
+|_    HARIS-PC  6.1  
+|_smb-vuln-ms10-061: NT_STATUS_OBJECT_NAME_NOT_FOUND
+| smb-security-mode: 
+|   account_used: guest
+|   authentication_level: user
+|   challenge_response: supported
+|_  message_signing: disabled (dangerous, but default)
+| smb-os-discovery: 
+|   OS: Windows 7 Professional 7601 Service Pack 1 (Windows 7 Professional 6.1)
+|   OS CPE: cpe:/o:microsoft:windows_7::sp1:professional
+|   Computer name: haris-PC
+|   NetBIOS computer name: HARIS-PC\x00
+|   Workgroup: WORKGROUP\x00
+|_  System time: 2025-05-28T07:58:06+01:00
+| smb-brute: 
+|_  guest:<blank> => Valid credentials
+| smb-ls: Volume \\10.129.192.43\Share
+| SIZE   TIME                 FILENAME
+| <DIR>  2017-07-14T13:48:44  .
+| <DIR>  2017-07-14T13:48:44  ..
+| 
+| 
+| Volume \\10.129.192.43\Users
+| SIZE   TIME                 FILENAME
+| <DIR>  2009-07-14T03:20:08  .
+| <DIR>  2009-07-14T03:20:08  ..
+| <DIR>  2009-07-14T03:20:08  Public
+| <DIR>  2009-07-14T03:20:08  Public\Documents
+| <DIR>  2009-07-14T03:20:08  Public\Downloads
+| <DIR>  2009-07-14T03:20:08  Public\Music
+| <DIR>  2009-07-14T03:20:08  Public\Pictures
+| <DIR>  2011-04-12T07:51:29  Public\Recorded TV
+| <DIR>  2009-07-14T03:20:08  Public\Videos
+|_
+| smb2-capabilities: 
+|   2:0:2: 
+|     Distributed File System
+|   2:1:0: 
+|     Distributed File System
+|     Leasing
+|_    Multi-credit operations
+|_smb-print-text: false
+| smb2-security-mode: 
+|   2:1:0: 
+|_    Message signing enabled but not required
+|_smb-flood: ERROR: Script execution failed (use -d to debug)
+| smb2-time: 
+|   date: 2025-05-28T06:53:23
+|_  start_date: 2025-05-28T06:48:29
+| smb-protocols: 
+|   dialects: 
+|     NT LM 0.12 (SMBv1) [dangerous, but default]
+|     2:0:2
+|_    2:1:0
+| smb-enum-shares: 
+|   account_used: guest
+|   \\10.129.192.43\ADMIN$: 
+|     Type: STYPE_DISKTREE_HIDDEN
+|     Comment: Remote Admin
+|     Anonymous access: <none>
+|     Current user access: <none>
+|   \\10.129.192.43\C$: 
+|     Type: STYPE_DISKTREE_HIDDEN
+|     Comment: Default share
+|     Anonymous access: <none>
+|     Current user access: <none>
+|   \\10.129.192.43\IPC$: 
+|     Type: STYPE_IPC_HIDDEN
+|     Comment: Remote IPC
+|     Anonymous access: READ
+|     Current user access: READ/WRITE
+|   \\10.129.192.43\Share: 
+|     Type: STYPE_DISKTREE
+|     Comment: 
+|     Anonymous access: <none>
+|     Current user access: READ
+|   \\10.129.192.43\Users: 
+|     Type: STYPE_DISKTREE
+|     Comment: 
+|     Anonymous access: <none>
+|_    Current user access: READ
+| smb-vuln-ms17-010: 
+|   VULNERABLE:
+|   Remote Code Execution vulnerability in Microsoft SMBv1 servers (ms17-010)
+|     State: VULNERABLE
+|     IDs:  CVE:CVE-2017-0143
+|     Risk factor: HIGH
+|       A critical remote code execution vulnerability exists in Microsoft SMBv1
+|        servers (ms17-010).
+|           
+|     Disclosure date: 2017-03-14
+|     References:
+|       https://technet.microsoft.com/en-us/library/security/ms17-010.aspx
+|       https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-0143
+|_      https://blogs.technet.microsoft.com/msrc/2017/05/12/customer-guidance-for-wannacrypt-attacks/
+|_smb-vuln-ms10-054: false
+
+NSE: Script Post-scanning.
+Initiating NSE at 01:59
+Completed NSE at 01:59, 0.00s elapsed
+Initiating NSE at 01:59
+Completed NSE at 01:59, 0.00s elapsed
+Initiating NSE at 01:59
+Completed NSE at 01:59, 0.00s elapsed
+Read data files from: /usr/bin/../share/nmap
+Nmap done: 1 IP address (1 host up) scanned in 366.50 seconds
+           Raw packets sent: 6 (240B) | Rcvd: 3 (116B)

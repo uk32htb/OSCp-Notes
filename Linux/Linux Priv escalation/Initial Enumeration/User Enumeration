@@ -1,0 +1,8 @@
+1) whoami :- present user logged in as 
+2) id :- more details about the user 
+3) sudo -l :- What we can run without credentials *** Super Important 
+4) cat /etc/passwd :- users created in the device (can be used to password spraying)
+		cat /etc/passwd | cut -d : -f 1 :- Will list only users 
+
+5) cat /etc/shadow :- If we have access to this, we can get the password hash which can be craked 
+6) history :- check old commands ran on this 

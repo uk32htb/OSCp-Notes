@@ -1,0 +1,4 @@
+We can use tool called "UACme" for this 
+  https://github.com/hfiref0x/UACME
+
+pgrep explorer :- This will give the PID off application runiing on x64 bit. Afther this we can migrate from x86 (32 bit) 

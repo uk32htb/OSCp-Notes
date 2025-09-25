@@ -1,0 +1,1 @@
+cat /etc/crontab :- Check if any cron job is run as a other user or root 

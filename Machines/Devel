@@ -1,0 +1,515 @@
+Machines
+
+
+
+./wes.py system.txt -i "Privilege"
+Windows Exploit Suggester 1.05 ( https://github.com/bitsadmin/wesng/ )
+[+] Parsing systeminfo output
+[+] Operating System
+    - Name: Windows 7 for 32-bit Systems
+    - Generation: 7
+    - Build: 7600
+    - Version: None
+    - Architecture: 32-bit
+    - Installed hotfixes: None
+[+] Loading definitions
+    - Creation date of definitions: 20250517
+[+] Determining missing patches
+[+] Applying display filters
+[!] Found vulnerabilities!
+
+Date: 20130409
+CVE: CVE-2013-1283
+KB: KB2840149
+Title: Vulnerabilities in Kernel-Mode Driver Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130409
+CVE: CVE-2013-1291
+KB: KB2840149
+Title: Vulnerabilities in Kernel-Mode Driver Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130409
+CVE: CVE-2013-1292
+KB: KB2840149
+Title: Vulnerabilities in Kernel-Mode Driver Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130409
+CVE: CVE-2013-1293
+KB: KB2840149
+Title: Vulnerabilities in Kernel-Mode Driver Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130409
+CVE: CVE-2013-1283
+KB: KB2808735
+Title: Vulnerabilities in Kernel-Mode Driver Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130409
+CVE: CVE-2013-1291
+KB: KB2808735
+Title: Vulnerabilities in Kernel-Mode Driver Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130409
+CVE: CVE-2013-1292
+KB: KB2808735
+Title: Vulnerabilities in Kernel-Mode Driver Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130409
+CVE: CVE-2013-1293
+KB: KB2808735
+Title: Vulnerabilities in Kernel-Mode Driver Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130409
+CVE: CVE-2013-1284
+KB: KB2813170
+Title: Vulnerabilities in Windows Kernel Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130409
+CVE: CVE-2013-1294
+KB: KB2813170
+Title: Vulnerabilities in Windows Kernel Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130312
+CVE: CVE-2013-1285
+KB: KB2807986
+Title: Vulnerabilities in Kernel-Mode Drivers Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130312
+CVE: CVE-2013-1286
+KB: KB2807986
+Title: Vulnerabilities in Kernel-Mode Drivers Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130312
+CVE: CVE-2013-1287
+KB: KB2807986
+Title: Vulnerabilities in Kernel-Mode Drivers Could Allow Elevation Of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130212
+CVE: CVE-2013-0076
+KB: KB2790113
+Title: Vulnerability in Windows Client/Server Run-time Subsystem (CSRSS) Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130212
+CVE: CVE-2013-0073
+KB: KB2789644
+Title: Vulnerability in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130212
+CVE: CVE-2013-0073
+KB: KB2789642
+Title: Vulnerability in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 4
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0008
+KB: KB2778930
+Title: Vulnerability in Windows Kernel-Mode Driver Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0001
+KB: KB2742598
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0002
+KB: KB2742598
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0003
+KB: KB2742598
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0004
+KB: KB2742598
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0001
+KB: KB2756920
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0002
+KB: KB2756920
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0003
+KB: KB2756920
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0004
+KB: KB2756920
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0001
+KB: KB2742595
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 4
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0002
+KB: KB2742595
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 4
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0003
+KB: KB2742595
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 4
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20130108
+CVE: CVE-2013-0004
+KB: KB2742595
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 4
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20120508
+CVE: CVE-2012-0178
+KB: KB2690533
+Title: Vulnerability in Windows Partition Manager Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20111229
+CVE: CVE-2011-3414
+KB: KB2656351
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 4
+Severity: Critical
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20111229
+CVE: CVE-2011-3416
+KB: KB2656351
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 4
+Severity: Critical
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20111229
+CVE: CVE-2011-3417
+KB: KB2656351
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 4
+Severity: Critical
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20111229
+CVE: CVE-2011-3414
+KB: KB2656355
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Critical
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20111229
+CVE: CVE-2011-3416
+KB: KB2656355
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Critical
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20111229
+CVE: CVE-2011-3417
+KB: KB2656355
+Title: Vulnerabilities in .NET Framework Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: Microsoft .NET Framework 3.5.1
+Severity: Critical
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20111213
+CVE: CVE-2011-2018
+KB: KB2633171
+Title: Vulnerability in Windows Kernel Could allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20111213
+CVE: CVE-2011-3408
+KB: KB2620712
+Title: Vulnerability in Windows Client/Server Run-time Subsystem Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20110614
+CVE: CVE-2011-1249
+KB: KB2503665
+Title: Vulnerability in Ancillary Function Driver Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20110208
+CVE: CVE-2011-0043
+KB: KB2425227
+Title: Vulnerabilities in Kerberos Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20110208
+CVE: CVE-2011-0091
+KB: KB2425227
+Title: Vulnerabilities in Kerberos Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20110208
+CVE: CVE-2010-4398
+KB: KB2393802
+Title: Vulnerabilities in Windows Kernel Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20110208
+CVE: CVE-2011-0045
+KB: KB2393802
+Title: Vulnerabilities in Windows Kernel Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20101214
+CVE: CVE-2010-3961
+KB: KB2442962
+Title: Vulnerability in Consent User Interface Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20101214
+CVE: CVE-2010-3338
+KB: KB2305420
+Title: Vulnerability in Task Scheduler Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20100810
+CVE: CVE-2010-2554
+KB: KB982799
+Title: Vulnerabilities in the Tracing Feature for Services Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20100810
+CVE: CVE-2010-2555
+KB: KB982799
+Title: Vulnerabilities in the Tracing Feature for Services Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20100209
+CVE: CVE-2010-0232
+KB: KB977165
+Title: Vulnerabilities in Windows Kernel Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+Date: 20100209
+CVE: CVE-2010-0233
+KB: KB977165
+Title: Vulnerabilities in Windows Kernel Could Allow Elevation of Privilege
+Affected product: Windows 7 for 32-bit Systems
+Affected component: 
+Severity: Important
+Impact: Elevation of Privilege
+Exploit: n/a
+
+[I] KB with the most recent release date
+    - ID: KB2840149
+    - Release date: 20130409
+[+] Done. Displaying 49 of the 236 vulnerabilities found.
+┌─[sg-dedivip-1]─[10.10.14.57]─[umarkhanhtb@htb-1ix9qhkjtr]─[~/wesng]

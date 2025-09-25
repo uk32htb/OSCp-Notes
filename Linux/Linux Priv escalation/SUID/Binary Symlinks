@@ -1,0 +1,11 @@
+This is vulnerability is on nginxed . 
+
+
+1) SUID should be set on "sudo"
+		find / type f -perm -04000 -ls 2>/dev/null 
+			/usr/bin/sudo :- SUID bit should be set as root 2) as
+2) nginxed should be running a version <= 1.6.2
+	dpkg -l | grep nginx
+3) We should have read/write access to log files
+		ls -al /var/log/nginx
+4) We can run the CVE to priv escalate it [[CVE-2016-1247]]

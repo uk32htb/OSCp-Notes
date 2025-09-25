@@ -1,0 +1,5 @@
+1) ip a :- Interfaces details 
+2) ip route :- routes in the device 
+3) arp -a or ip neigh :- Will give arp details. 
+4) netstat -ano :- Ports open in the device 
+5) 

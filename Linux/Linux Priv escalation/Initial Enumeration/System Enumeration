@@ -1,0 +1,4 @@
+uname -a :- details of the device 
+lscpu :- details about archit of the system 
+ps aux :- will list services running on the system 
+hostname :- Check if its is similar to any vulnerability. 

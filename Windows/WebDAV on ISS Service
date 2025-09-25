@@ -1,0 +1,17 @@
+Supports .asp,.aspx,.config and .php
+
+Tools 
+1) davtest :- used for Scan, authenticate and exploit a WebDAV server 
+2) cadaver :- Supports sile upload, download and on-screen display 
+
+
+nmap -sV -p 80 --script=http-enum <IP address>
+
+
+===============================================================================================
+
+davtest -auth username:password -url <URL>/<Directory> :- This will tell what exteions are allowed 
+cadaver <URL>/<Directory>  :- This will give the basic webshell with the browser. From here we can upload the webshell in to the site and get reverse shell.
+  put <file name>
+
+Note when using Metasploit always keep the host as "/webdav/test.asp" 

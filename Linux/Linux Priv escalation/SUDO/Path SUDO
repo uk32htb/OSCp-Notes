@@ -1,0 +1,16 @@
+Allows command to run as root
+
+1) sudo -l :- what can we run as "root"
+		check "gtfobin" to check how to escalate further. 
+
+
+
+if we have access access to something like wget, we can use it to transfer the files. (For this we can check the walkthrough of Sunday machine in Try hack me)
+
+If the output of sudo -l is as below check the vulnerability associated to it. 
+	Note:- This is the vulnerability [[CVE-2019-14287]]
+	user can may run the following command on sudo-privilages 
+		(ALL, !root) NOPASSWD: /bin/bash
+	"Run the command "sudo -u#-1 /bin/bash""
+
+If the we see the sudo version is below 1.8.26 and when we try to switch the user, we can see * while entering the password then this may be vulnerable to [[CVE-2019-14287]] 

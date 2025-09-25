@@ -1,0 +1,13 @@
+1) DNS Zone transfer :-  Can copy DNS enties from server to local or own DNS server. 
+
+DNSenum :-We can sue a tool called DNS Enum to brute force to get subdomains or for zone transfer.
+      dnsenum <domain>
+DIG :- This tool is like NSLOOKUP and we can use it for zone transfer too.
+  dig axfr @<NS server> <domain>
+
+fierce :- Another tool fot zone transfer. 
+      fierce <domain>
+
+2) Nmap for host scan 
+      # sudo nmap -sn  <Network>
+      # sudo nmap -sS -p- -Pn <Network> -sC -A 

@@ -1,0 +1,3 @@
+Checking which files we have access to 
+
+1) Check /etc/passwd and /etc/shadow (check if we can read and write the files with "ls -al")
